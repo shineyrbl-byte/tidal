@@ -22,7 +22,7 @@ signs. Everything runs on the phone, offline, and the video never leaves it.
 > Built for **GenHacks 2026**, Healthcare & Environmental track.
 > ⚠️ A screening aid for trained health workers, not a diagnostic device. Always follow your local protocol.
 
-**▶ Live:** _deploying_ · **🎬 Video:** _coming soon_
+**▶ Live:** https://tidal-psi.vercel.app · **🎬 Video:** _coming soon_
 
 ## How a check works
 
