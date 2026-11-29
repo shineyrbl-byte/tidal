@@ -1,0 +1,1788 @@
+{
+ "date": "2026-11-29",
+ "overall": {
+  "runs": 208,
+  "usable": 176,
+  "recount": 32,
+  "mae": 0.19,
+  "within2": 0.989,
+  "within5": 1,
+  "classAgree": 0.998,
+  "dangerousMisses": "1/241",
+  "appCorrect": 1,
+  "appRecountShare": 0.156,
+  "appDangerousMisses": "0/240"
+ },
+ "byCondition": {
+  "clean": {
+   "runs": 26,
+   "usable": 26,
+   "recount": 0,
+   "mae": 0.03,
+   "within2": 1,
+   "within5": 1,
+   "classAgree": 1,
+   "dangerousMisses": "0/36",
+   "appCorrect": 1,
+   "appRecountShare": 0,
+   "appDangerousMisses": "0/36"
+  },
+  "sensor noise": {
+   "runs": 26,
+   "usable": 26,
+   "recount": 0,
+   "mae": 0.08,
+   "within2": 1,
+   "within5": 1,
+   "classAgree": 1,
+   "dangerousMisses": "0/36",
+   "appCorrect": 1,
+   "appRecountShare": 0,
+   "appDangerousMisses": "0/36"
+  },
+  "lighting flicker": {
+   "runs": 26,
+   "usable": 26,
+   "recount": 0,
+   "mae": 0.03,
+   "within2": 1,
+   "within5": 1,
+   "classAgree": 1,
+   "dangerousMisses": "0/36",
+   "appCorrect": 1,
+   "appRecountShare": 0,
+   "appDangerousMisses": "0/36"
+  },
+  "hand-held shake": {
+   "runs": 26,
+   "usable": 26,
+   "recount": 0,
+   "mae": 0.05,
+   "within2": 1,
+   "within5": 1,
+   "classAgree": 1,
+   "dangerousMisses": "0/36",
+   "appCorrect": 1,
+   "appRecountShare": 0,
+   "appDangerousMisses": "0/36"
+  },
+  "irregular breathing": {
+   "runs": 26,
+   "usable": 26,
+   "recount": 0,
+   "mae": 0.46,
+   "within2": 1,
+   "within5": 1,
+   "classAgree": 1,
+   "dangerousMisses": "0/36",
+   "appCorrect": 1,
+   "appRecountShare": 0,
+   "appDangerousMisses": "0/36"
+  },
+  "small movement (shallow)": {
+   "runs": 26,
+   "usable": 20,
+   "recount": 6,
+   "mae": 0.4,
+   "within2": 0.9,
+   "within5": 1,
+   "classAgree": 0.982,
+   "dangerousMisses": "1/25",
+   "appCorrect": 1,
+   "appRecountShare": 0.25,
+   "appDangerousMisses": "0/24"
+  },
+  "all combined": {
+   "runs": 26,
+   "usable": 26,
+   "recount": 0,
+   "mae": 0.36,
+   "within2": 1,
+   "within5": 1,
+   "classAgree": 1,
+   "dangerousMisses": "0/36",
+   "appCorrect": 1,
+   "appRecountShare": 0,
+   "appDangerousMisses": "0/36"
+  },
+  "child moves (4 s)": {
+   "runs": 26,
+   "usable": 0,
+   "recount": 26,
+   "mae": 0,
+   "within2": 0,
+   "within5": 0,
+   "classAgree": 0,
+   "dangerousMisses": "0/0",
+   "appCorrect": 0,
+   "appRecountShare": 1,
+   "appDangerousMisses": "0/0"
+  }
+ },
+ "rows": [
+  {
+   "cond": "clean",
+   "bpm": 24,
+   "seed": 1,
+   "est": 23.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 24,
+   "seed": 2,
+   "est": 23.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 30,
+   "seed": 1,
+   "est": 29.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 30,
+   "seed": 2,
+   "est": 29.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 36,
+   "seed": 1,
+   "est": 35.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 36,
+   "seed": 2,
+   "est": 35.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 39,
+   "seed": 1,
+   "est": 38.95,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 39,
+   "seed": 2,
+   "est": 38.95,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 42,
+   "seed": 1,
+   "est": 41.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 42,
+   "seed": 2,
+   "est": 41.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 46,
+   "seed": 1,
+   "est": 45.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 46,
+   "seed": 2,
+   "est": 45.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 49,
+   "seed": 1,
+   "est": 48.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 49,
+   "seed": 2,
+   "est": 48.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 52,
+   "seed": 1,
+   "est": 51.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 52,
+   "seed": 2,
+   "est": 51.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 56,
+   "seed": 1,
+   "est": 55.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 56,
+   "seed": 2,
+   "est": 55.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 59,
+   "seed": 1,
+   "est": 59,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 59,
+   "seed": 2,
+   "est": 59,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 62,
+   "seed": 1,
+   "est": 62,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 62,
+   "seed": 2,
+   "est": 62,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 68,
+   "seed": 1,
+   "est": 67.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 68,
+   "seed": 2,
+   "est": 67.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 74,
+   "seed": 1,
+   "est": 73.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "clean",
+   "bpm": 74,
+   "seed": 2,
+   "est": 73.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 24,
+   "seed": 1,
+   "est": 23.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 24,
+   "seed": 2,
+   "est": 24.01,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 30,
+   "seed": 1,
+   "est": 29.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 30,
+   "seed": 2,
+   "est": 30,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 36,
+   "seed": 1,
+   "est": 35.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 36,
+   "seed": 2,
+   "est": 36.04,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 39,
+   "seed": 1,
+   "est": 38.99,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 39,
+   "seed": 2,
+   "est": 38.89,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 42,
+   "seed": 1,
+   "est": 42.01,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 42,
+   "seed": 2,
+   "est": 41.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 46,
+   "seed": 1,
+   "est": 46,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 46,
+   "seed": 2,
+   "est": 46.05,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 49,
+   "seed": 1,
+   "est": 48.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 49,
+   "seed": 2,
+   "est": 49.17,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 52,
+   "seed": 1,
+   "est": 51.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 52,
+   "seed": 2,
+   "est": 52.02,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 56,
+   "seed": 1,
+   "est": 55.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 56,
+   "seed": 2,
+   "est": 54.86,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 59,
+   "seed": 1,
+   "est": 58.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 59,
+   "seed": 2,
+   "est": 59.05,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 62,
+   "seed": 1,
+   "est": 62,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 62,
+   "seed": 2,
+   "est": 62,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 68,
+   "seed": 1,
+   "est": 68,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 68,
+   "seed": 2,
+   "est": 67.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 74,
+   "seed": 1,
+   "est": 73.93,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "sensor noise",
+   "bpm": 74,
+   "seed": 2,
+   "est": 74.01,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 24,
+   "seed": 1,
+   "est": 23.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 24,
+   "seed": 2,
+   "est": 23.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 30,
+   "seed": 1,
+   "est": 29.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 30,
+   "seed": 2,
+   "est": 29.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 36,
+   "seed": 1,
+   "est": 35.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 36,
+   "seed": 2,
+   "est": 35.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 39,
+   "seed": 1,
+   "est": 38.95,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 39,
+   "seed": 2,
+   "est": 38.95,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 42,
+   "seed": 1,
+   "est": 41.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 42,
+   "seed": 2,
+   "est": 41.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 46,
+   "seed": 1,
+   "est": 45.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 46,
+   "seed": 2,
+   "est": 45.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 49,
+   "seed": 1,
+   "est": 48.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 49,
+   "seed": 2,
+   "est": 48.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 52,
+   "seed": 1,
+   "est": 51.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 52,
+   "seed": 2,
+   "est": 51.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 56,
+   "seed": 1,
+   "est": 55.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 56,
+   "seed": 2,
+   "est": 55.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 59,
+   "seed": 1,
+   "est": 59,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 59,
+   "seed": 2,
+   "est": 59,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 62,
+   "seed": 1,
+   "est": 62,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 62,
+   "seed": 2,
+   "est": 62,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 68,
+   "seed": 1,
+   "est": 67.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 68,
+   "seed": 2,
+   "est": 67.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 74,
+   "seed": 1,
+   "est": 73.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "lighting flicker",
+   "bpm": 74,
+   "seed": 2,
+   "est": 73.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 24,
+   "seed": 1,
+   "est": 23.93,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 24,
+   "seed": 2,
+   "est": 24.03,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 30,
+   "seed": 1,
+   "est": 29.95,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 30,
+   "seed": 2,
+   "est": 30.03,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 36,
+   "seed": 1,
+   "est": 35.88,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 36,
+   "seed": 2,
+   "est": 36,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 39,
+   "seed": 1,
+   "est": 39.02,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 39,
+   "seed": 2,
+   "est": 39.02,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 42,
+   "seed": 1,
+   "est": 41.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 42,
+   "seed": 2,
+   "est": 41.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 46,
+   "seed": 1,
+   "est": 46.05,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 46,
+   "seed": 2,
+   "est": 45.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 49,
+   "seed": 1,
+   "est": 48.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 49,
+   "seed": 2,
+   "est": 48.9,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 52,
+   "seed": 1,
+   "est": 51.89,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 52,
+   "seed": 2,
+   "est": 51.92,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 56,
+   "seed": 1,
+   "est": 56,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 56,
+   "seed": 2,
+   "est": 55.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 59,
+   "seed": 1,
+   "est": 58.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 59,
+   "seed": 2,
+   "est": 58.84,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 62,
+   "seed": 1,
+   "est": 62,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 62,
+   "seed": 2,
+   "est": 62,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 68,
+   "seed": 1,
+   "est": 67.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 68,
+   "seed": 2,
+   "est": 67.96,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 74,
+   "seed": 1,
+   "est": 73.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "hand-held shake",
+   "bpm": 74,
+   "seed": 2,
+   "est": 73.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 24,
+   "seed": 1,
+   "est": 24.22,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 24,
+   "seed": 2,
+   "est": 24.11,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 30,
+   "seed": 1,
+   "est": 29.65,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 30,
+   "seed": 2,
+   "est": 30.14,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 36,
+   "seed": 1,
+   "est": 35.77,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 36,
+   "seed": 2,
+   "est": 35.33,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 39,
+   "seed": 1,
+   "est": 39.06,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 39,
+   "seed": 2,
+   "est": 39.22,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 42,
+   "seed": 1,
+   "est": 41.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 42,
+   "seed": 2,
+   "est": 42.68,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 46,
+   "seed": 1,
+   "est": 45.81,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 46,
+   "seed": 2,
+   "est": 46.9,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 49,
+   "seed": 1,
+   "est": 49.46,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 49,
+   "seed": 2,
+   "est": 48.06,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 52,
+   "seed": 1,
+   "est": 51.64,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 52,
+   "seed": 2,
+   "est": 51.52,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 56,
+   "seed": 1,
+   "est": 54.8,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 56,
+   "seed": 2,
+   "est": 56.64,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 59,
+   "seed": 1,
+   "est": 59.02,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 59,
+   "seed": 2,
+   "est": 58.66,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 62,
+   "seed": 1,
+   "est": 61.54,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 62,
+   "seed": 2,
+   "est": 62.78,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 68,
+   "seed": 1,
+   "est": 67.42,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 68,
+   "seed": 2,
+   "est": 67.04,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 74,
+   "seed": 1,
+   "est": 74.32,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "irregular breathing",
+   "bpm": 74,
+   "seed": 2,
+   "est": 74.66,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 24,
+   "seed": 1,
+   "est": 24,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 24,
+   "seed": 2,
+   "est": 24,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 30,
+   "seed": 1,
+   "est": 29.95,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 30,
+   "seed": 2,
+   "est": 30,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 36,
+   "seed": 1,
+   "est": 36.27,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 36,
+   "seed": 2,
+   "est": 26.25,
+   "quality": "poor",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 39,
+   "seed": 1,
+   "est": 38.99,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 39,
+   "seed": 2,
+   "est": 38.97,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 42,
+   "seed": 1,
+   "est": 38.9,
+   "quality": "fair",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 42,
+   "seed": 2,
+   "est": 42.06,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 46,
+   "seed": 1,
+   "est": 45.94,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 46,
+   "seed": 2,
+   "est": 46.07,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 49,
+   "seed": 1,
+   "est": 48.99,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 49,
+   "seed": 2,
+   "est": 14.68,
+   "quality": "poor",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 52,
+   "seed": 1,
+   "est": 51.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 52,
+   "seed": 2,
+   "est": 52.01,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 56,
+   "seed": 1,
+   "est": 32.05,
+   "quality": "poor",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 56,
+   "seed": 2,
+   "est": 55.26,
+   "quality": "poor",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 59,
+   "seed": 1,
+   "est": 55.89,
+   "quality": "fair",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 59,
+   "seed": 2,
+   "est": 59.02,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 62,
+   "seed": 1,
+   "est": 62,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 62,
+   "seed": 2,
+   "est": 15.24,
+   "quality": "poor",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 68,
+   "seed": 1,
+   "est": 16.86,
+   "quality": "poor",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 68,
+   "seed": 2,
+   "est": 68.04,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 74,
+   "seed": 1,
+   "est": 73.93,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "small movement (shallow)",
+   "bpm": 74,
+   "seed": 2,
+   "est": 72.95,
+   "quality": "fair",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 24,
+   "seed": 1,
+   "est": 24.17,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 24,
+   "seed": 2,
+   "est": 24.1,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 30,
+   "seed": 1,
+   "est": 29.79,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 30,
+   "seed": 2,
+   "est": 30.12,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 36,
+   "seed": 1,
+   "est": 35.83,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 36,
+   "seed": 2,
+   "est": 35.48,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 39,
+   "seed": 1,
+   "est": 39.06,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 39,
+   "seed": 2,
+   "est": 39.15,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 42,
+   "seed": 1,
+   "est": 42.11,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 42,
+   "seed": 2,
+   "est": 42.46,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 46,
+   "seed": 1,
+   "est": 45.91,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 46,
+   "seed": 2,
+   "est": 46.79,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 49,
+   "seed": 1,
+   "est": 49.34,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 49,
+   "seed": 2,
+   "est": 48.21,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 52,
+   "seed": 1,
+   "est": 51.72,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 52,
+   "seed": 2,
+   "est": 51.64,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 56,
+   "seed": 1,
+   "est": 55.04,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 56,
+   "seed": 2,
+   "est": 56.54,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 59,
+   "seed": 1,
+   "est": 58.98,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 59,
+   "seed": 2,
+   "est": 58.7,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 62,
+   "seed": 1,
+   "est": 61.64,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 62,
+   "seed": 2,
+   "est": 62.64,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 68,
+   "seed": 1,
+   "est": 67.62,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 68,
+   "seed": 2,
+   "est": 67.27,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 74,
+   "seed": 1,
+   "est": 74.2,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "all combined",
+   "bpm": 74,
+   "seed": 2,
+   "est": 74.49,
+   "quality": "good",
+   "moved": 0
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 24,
+   "seed": 1,
+   "est": 73.47,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 24,
+   "seed": 2,
+   "est": 76.92,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 30,
+   "seed": 1,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 30,
+   "seed": 2,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 36,
+   "seed": 1,
+   "est": 73.47,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 36,
+   "seed": 2,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 39,
+   "seed": 1,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 39,
+   "seed": 2,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 42,
+   "seed": 1,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 42,
+   "seed": 2,
+   "est": 73.97,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 46,
+   "seed": 1,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 46,
+   "seed": 2,
+   "est": 73.97,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 49,
+   "seed": 1,
+   "est": 48.99,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 49,
+   "seed": 2,
+   "est": 76.92,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 52,
+   "seed": 1,
+   "est": 75.51,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 52,
+   "seed": 2,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 56,
+   "seed": 1,
+   "est": 76.92,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 56,
+   "seed": 2,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 59,
+   "seed": 1,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 59,
+   "seed": 2,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 62,
+   "seed": 1,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 62,
+   "seed": 2,
+   "est": 75.63,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 68,
+   "seed": 1,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 68,
+   "seed": 2,
+   "est": 76.92,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 74,
+   "seed": 1,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  },
+  {
+   "cond": "child moves (4 s)",
+   "bpm": 74,
+   "seed": 2,
+   "est": 76.27,
+   "quality": "poor",
+   "moved": 0.083
+  }
+ ]
+}

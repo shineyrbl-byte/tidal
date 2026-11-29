@@ -134,10 +134,16 @@ export function components(series: number[][], k: number): Float64Array[] {
   return result;
 }
 
-/** Fraction of frames with large whole-frame change (child moved / camera shook). */
-export function movementShare(global: number[]): number {
+/** Fraction of frames with large whole-frame change (child moved / camera shook).
+ *  Robust threshold: median + 6 × MAD of the frame-difference energy, so sensor noise doesn't hide movement. */
+export function movementShare(global: number[], fps = 30): number {
   if (global.length < 10) return 0;
   const sorted = [...global].sort((a, b) => a - b);
-  const med = sorted[Math.floor(sorted.length / 2)] || 1e-6;
-  return global.filter((g) => g > med * 4 && g > 2).length / global.length;
+  const med = sorted[Math.floor(sorted.length / 2)];
+  const mad = [...global].map((g) => Math.abs(g - med)).sort((a, b) => a - b)[Math.floor(global.length / 2)] * 1.4826;
+  const thr = Math.max(med + 6 * mad, med * 1.5 + 0.5);
+  // A movement is an episode, not single frames: mark ±0.5 s around every spike.
+  const pad = Math.round(fps / 2), moved = new Uint8Array(global.length);
+  global.forEach((g, i) => { if (g > thr) for (let j = Math.max(0, i - pad); j <= Math.min(global.length - 1, i + pad); j++) moved[j] = 1; });
+  return moved.reduce((a, b) => a + b, 0) / global.length;
 }

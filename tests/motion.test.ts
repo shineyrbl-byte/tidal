@@ -36,3 +36,13 @@ test('regression: heavy sensor noise gives the true rate, not a keyframe artefac
     assert.ok(Math.abs(e.bpm - bpm) <= 2, `${bpm}: got ${e.bpm.toFixed(1)} (${e.quality})`);
   }
 });
+
+test('child movement forces a recount instead of a wrong rate', async () => {
+  const { analyse } = await import('../src/analyse.ts');
+  const v = synthVideo({ bpm: 36, secs: 40, moveAt: [20, 24], noise: 2, seed: 5 });
+  const tr = new MotionTracker(v.w, v.h, v.roi);
+  v.frames.forEach((f, i) => tr.push(f, i / v.fps));
+  const a = analyse(tr);
+  assert.equal(a.quality, 'poor', `moved ${a.moved}`);
+  assert.match(a.reasons[0], /moved/);
+});
