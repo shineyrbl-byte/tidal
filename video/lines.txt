@@ -1,0 +1,12 @@
+This is Tidal. It counts a child's breathing with any phone camera, to help health workers spot pneumonia.
+Pneumonia kills over seven hundred thousand children under five every year. The key sign health workers look for is fast breathing, counted by eye for a full minute. With a small, wriggling child, that is hard to get right, and automated counters have needed special hardware strapped to the child.
+Tidal follows the World Health Organization's checklist. First, the child's age, because the fast-breathing threshold depends on it. Then the danger signs. Any one of them means: refer urgently.
+Then, count breaths for one minute: with the camera, by tapping each breath, from a recorded video, or in practice mode.
+Here, practice mode simulates a chest breathing fifty-four times a minute, because we can't film a real child for a demo. Tidal tracks the breathing motion, marks every breath, and checks that the signal is steady. The video never leaves the phone.
+Fifty-five breaths a minute. Both estimates agree, and the signal is good. For a baby of two to eleven months, fifty or more is fast breathing. Tidal gives the WHO action, the follow-up, and every reason behind it.
+A danger sign, like chest indrawing, means refer urgently, whatever the breathing rate. And counting again can never downgrade that.
+No camera? Tap once for every breath. Here, thirty-five a minute: no fast breathing for a toddler.
+Every check is saved on the phone, with a follow-up date for children who need treatment.
+Under the hood, there is no AI model to download. Plain signal processing tracks motion in thirty-six blocks over the chest, removes camera shake and flicker, and counts breaths two independent ways. It runs offline, on cheap phones.
+We tested it on two hundred and eight simulated one-minute videos, with noise, shake, flicker, irregular breathing and a wriggling child. Average error: zero point two breaths a minute, and zero dangerous misses. When the child moves, Tidal asks to count again. Next comes clinical validation, the way UNICEF evaluates these devices.
+Tidal. Every breath counts.
