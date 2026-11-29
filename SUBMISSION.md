@@ -1,5 +1,7 @@
 # Devpost submission: GenHacks 2026, track **Healthcare & Environmental**
 
+> ✅ **SUBMITTED on Devpost, 30 Nov 2026** (Healthcare track).
+>
 > Deadline: **26 Dec 2026, 5:00 PM ET** (27 Dec, 3:30 AM IST). Add every team member on Devpost. Video must have **embedding on** (YouTube default).
 
 **Project name:** Tidal
