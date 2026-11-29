@@ -77,27 +77,28 @@ export function spectralRate(x: ArrayLike<number>, fs: number): Spectral {
   const total = pw.reduce((u, v) => u + v, 0) || 1e-12;
   const w = Math.max(1, Math.round(best * 0.12));
   let near = 0; for (let k = Math.max(k0, best - w); k <= Math.min(k1, best + w); k++) near += p(k);
-  return { bpm: ((best + shift) * fs * 60) / n, snr: b / median, conc: near / total };
+  let bpm = ((best + shift) * fs * 60) / n;
+  return { bpm, snr: b / median, conc: Math.min(1, near / total) };
 }
 
 // ---------- peak counting ----------
 export interface Count { peaks: number[]; bpm: number; cv: number }
-/** Breath-by-breath peaks with a refractory period and an adaptive prominence threshold. */
+/** Breath-by-breath counting: upward zero-crossings with hysteresis, each breath marked at its peak.
+ *  Run on a signal narrowed around the breathing rhythm, this is robust to sensor noise. */
 export function countBreaths(x: ArrayLike<number>, fs: number, maxBpm = 110): Count {
   const n = x.length, minGap = Math.round((60 / maxBpm) * fs);
-  const sorted = Array.from(x, Math.abs).sort((a, b) => a - b);
-  const thr = 0.25 * (sorted[Math.floor(n * 0.9)] || 0); // robust amplitude scale
+  let rms = 0; for (let i = 0; i < n; i++) rms += x[i] * x[i]; rms = Math.sqrt(rms / (n || 1));
+  const hyst = 0.2 * rms;
   const peaks: number[] = [];
-  let armed = true, lastMin = Infinity;
-  for (let i = 1; i < n - 1; i++) {
-    lastMin = Math.min(lastMin, x[i]);
-    if (!armed && x[i] < -thr * 0.2) armed = true; // must swing back down (hysteresis) before the next breath
-    if (armed && x[i] > thr && x[i] >= x[i - 1] && x[i] > x[i + 1] && x[i] - lastMin > thr) {
-      if (peaks.length && i - peaks[peaks.length - 1] < minGap) {
-        if (x[i] > x[peaks[peaks.length - 1]]) peaks[peaks.length - 1] = i; // keep the taller of two close peaks
-        continue;
+  let state: 'low' | 'high' = x[0] > 0 ? 'high' : 'low', peakAt = -1;
+  for (let i = 1; i < n; i++) {
+    if (state === 'low' && x[i] > hyst) { state = 'high'; peakAt = i; }
+    else if (state === 'high') {
+      if (peakAt >= 0 && x[i] > x[peakAt]) peakAt = i;
+      if (x[i] < -hyst) {
+        if (peakAt >= 0 && (!peaks.length || peakAt - peaks[peaks.length - 1] >= minGap)) peaks.push(peakAt);
+        state = 'low'; peakAt = -1;
       }
-      peaks.push(i); armed = false; lastMin = Infinity;
     }
   }
   const iv = peaks.slice(1).map((p, i) => (p - peaks[i]) / fs);
@@ -115,7 +116,10 @@ export interface Estimate { bpm: number; spectral: number; counted: number; brea
 export function estimate(raw: ArrayLike<number>, fs: number): Estimate {
   const x = bandpass(raw, fs);
   const s = spectralRate(x, fs);
-  const c = countBreaths(x, fs);
+  // Rate-adaptive band before counting (0.5×–1.8× the dominant rhythm): drops drift below and noise above.
+  const f0 = s.bpm / 60;
+  const xc = bandpass(raw, fs, Math.max(BAND.lo, 0.5 * f0), Math.min(BAND.hi, Math.max(0.5, 1.8 * f0)));
+  const c = countBreaths(xc, fs);
   const agree = c.bpm > 0 && Math.abs(s.bpm - c.bpm) <= Math.max(4, 0.12 * s.bpm);
   const reasons: string[] = [];
   if (!agree) reasons.push(`Spectral (${s.bpm.toFixed(0)}) and counted (${c.bpm.toFixed(0)}) rates disagree.`);
@@ -125,4 +129,9 @@ export function estimate(raw: ArrayLike<number>, fs: number): Estimate {
   // The count is what a health worker would do by hand; prefer it when the two agree, else the spectral estimate.
   const bpm = agree ? c.bpm : s.bpm;
   return { bpm, spectral: s.bpm, counted: c.bpm, breaths: c.peaks.length, snr: s.snr, conc: s.conc, cv: c.cv, agree, quality, reasons };
+}
+
+/** How breathing-like a raw trace is (spectral concentration after band-pass): used to pick the best component. */
+export function rhythmScore(raw: ArrayLike<number>, fs: number): number {
+  return raw.length > fs * 4 ? spectralRate(bandpass(raw, fs), fs).conc : 0;
 }
