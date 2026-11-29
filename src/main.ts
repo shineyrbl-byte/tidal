@@ -125,7 +125,7 @@ function viewResult(): string {
   const bpm = S.tapBpm ?? (a ? Math.round(a.bpm) : null);
   return `${stepsBar(4)}<article class="result" aria-live="polite">
     <div class="rhead ${r.level}"><div class="kicker">${esc(S.ageMonths != null ? ageLabel(S.ageMonths) : '')}${bpm != null && r.level !== 'recount' ? ` · ${bpm} breaths/min` : ''}</div><h2>${esc(r.title)}</h2></div>
-    ${bpm != null ? `<div class="metrics"><div><b>${bpm}</b><span>breaths / min</span></div><div><b>${r.threshold}+</b><span>fast for this age</span></div><div><b>${a ? `<span class="q ${a.quality}">${a.quality}</span>` : 'tap'}</b><span>${a ? `${a.breaths} breaths counted` : 'manual count'}</span></div></div>` : ''}
+    ${bpm != null && r.level !== 'recount' ? `<div class="metrics"><div><b>${bpm}</b><span>breaths / min</span></div><div><b>${r.threshold}+</b><span>fast for this age</span></div><div><b>${a ? `<span class="q ${a.quality}">${a.quality}</span>` : 'tap'}</b><span>${a ? `${a.breaths} breaths counted` : 'manual count'}</span></div></div>` : ''}
     ${a ? `<div style="padding:0 12px"><canvas class="wave" id="wave"></canvas></div>` : ''}
     <div class="rbody"><b>What to do</b><ol>${r.actions.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>
       <ul class="why">${r.why.map((x) => `<li>${esc(x)}</li>`).join('')}${a ? `<li>Camera estimate: ${a.counted.toFixed(0)}/min counted breath-by-breath, ${a.spectral.toFixed(0)}/min from the rhythm${a.agree ? ' (they agree)' : ''}.</li>` : ''}</ul></div>
@@ -242,7 +242,7 @@ function finishMeasure() {
   stopAll();
   if (!tracker || S.elapsed < 20) { S.error = 'Too short to count. Record at least 30 seconds.'; S.screen = 'mode'; render(); return; }
   S.analysis = analyse(tracker);
-  S.result = classify({ ageMonths: S.ageMonths!, bpm: S.analysis.bpm, quality: S.analysis.quality, dangers: [] });
+  S.result = classify({ ageMonths: S.ageMonths!, bpm: S.analysis.bpm, quality: S.analysis.quality, dangers: activeDangers() });
   S.screen = 'result'; render();
 }
 
@@ -255,7 +255,7 @@ document.addEventListener('click', (ev) => {
   else if (act === 'go') { stopAll(); S.screen = el.dataset.s as Screen; if (S.screen === 'age') reset(); render(); window.scrollTo({ top: 0 }); }
   else if (act === 'danger') { S.dangers[el.dataset.d as DangerSign] = el.dataset.v === '1'; render(); }
   else if (act === 'none') { DANGERS.forEach((d) => (S.dangers[d] = false)); render(); }
-  else if (act === 'refer') { S.analysis = null; S.tapBpm = null; S.method = 'danger signs'; S.result = classify({ ageMonths: S.ageMonths!, bpm: null, dangers: DANGERS.filter((d) => S.dangers[d]) }); S.screen = 'result'; render(); }
+  else if (act === 'refer') { S.analysis = null; S.tapBpm = null; S.method = 'danger signs'; S.result = classify({ ageMonths: S.ageMonths!, bpm: null, dangers: activeDangers() }); S.screen = 'result'; render(); }
   else if (act === 'mode') startMeasure(el.dataset.m as Mode);
   else if (act === 'tapmode') { taps = []; S.screen = 'tap'; render(); }
   else if (act === 'tap') {
@@ -281,10 +281,13 @@ function finishTap() {
   // Rate from the intervals between taps (count − 1 intervals over the elapsed time), the same as a timed count.
   S.tapBpm = secs > 0 ? Math.round(((taps.length - 1) / secs) * 60) : null;
   S.analysis = null; S.method = 'tap count';
-  S.result = classify({ ageMonths: S.ageMonths!, bpm: secs >= 15 ? S.tapBpm : null, quality: secs >= 45 ? 'good' : 'fair', dangers: [] });
+  S.result = classify({ ageMonths: S.ageMonths!, bpm: secs >= 15 ? S.tapBpm : null, quality: secs >= 45 ? 'good' : 'fair', dangers: activeDangers() });
   if (secs < 15) S.result.why.push('Tap for at least 15 seconds (ideally a full minute).');
   S.screen = 'result'; render();
 }
+
+/** Danger signs always flow into the result: a breathing count can never downgrade an urgent referral. */
+const activeDangers = () => DANGERS.filter((d) => S.dangers[d]);
 
 function reset() { S.ageMonths = null; S.dangers = {}; S.analysis = null; S.result = null; S.tapBpm = null; S.error = ''; tracker = null; }
 
