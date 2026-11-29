@@ -1,0 +1,15 @@
+node_modules
+dist
+.DS_Store
+.vercel
+.env*
+__pycache__
+video/raw*
+video/panels
+video/seg
+video/*.aiff
+video/*.wav
+video/*.mp4
+video/marks.json
+video/thumbnail.png
+video/*.srt
